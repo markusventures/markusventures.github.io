@@ -228,19 +228,10 @@
         .investments li:last-child { border-bottom: 0; }
         .investments small { text-align: right; }
 
-        .exploring-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: clamp(1rem, 4vw, 2rem);
-        }
+        .exploring-section + .exploring-section { margin-top: 1.4rem; }
+        .exploring-section h3 { margin-bottom: .3rem; }
+        .exploring-intro { display: block; font-size: .8125rem; }
 
-        .exploring-grid h4, .exploring-intro {
-            display: block;
-            margin-top: .45rem;
-            color: var(--muted);
-        }
-
-        .recommendations + h4 { margin-top: .9rem; }
         .recommendations li { border-bottom: 1px solid var(--line); }
 
         .recommendations a {
@@ -262,7 +253,6 @@
             .site-nav .link-list { column-gap: .85rem; }
             .timeline > div { grid-template-columns: 1fr; }
             .speaking-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-            .exploring-grid { grid-template-columns: 1fr; }
         }
     </style>
     <!-- Privacy-friendly analytics by Plausible -->
@@ -278,7 +268,7 @@
         <ul class="link-list">
             <li><a href="#building">Building</a></li>
             <li><a href="#speaking">Speaking</a></li>
-            <li><a href="#investing">Investing</a></li>
+            <li><a href="#investing">Angel Investing</a></li>
             <li><a href="#exploring">Exploring</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
@@ -390,7 +380,7 @@
         </section>
 
         <section id="investing">
-            <h2>Investing</h2>
+            <h2>Angel Investing</h2>
             <ul class="investments">
                 <li><a href="https://www.gpi-fitting.de/">GPI Fitting</a><small>Sports</small></li>
                 <li><a href="https://wepush.com">WePush</a><small>Marketing Tech</small></li>
@@ -402,91 +392,94 @@
         <section id="exploring">
             <h2>Exploring</h2>
             <p class="muted section-note">My current favorite essays, books &amp; podcasts. Got a recommendation? Please share ☕️</p>
-            <div class="exploring-grid">
-                <div>
-                    <h3>Books &amp; Essays</h3>
-                    <h4>Essays</h4>
-                    <ul class="recommendations">
-                        <li><a href="https://paulgraham.com/taste.html" target="_blank" rel="noopener">
-                            <strong>Taste for Makers</strong>
-                            <small>Paul Graham · Essay</small>
-                        </a></li>
-                        <li><a href="https://www.highagency.com/" target="_blank" rel="noopener">
-                            <strong>High Agency in 30 Minutes</strong>
-                            <small>highagency.com · Essay</small>
-                        </a></li>
-                        <li><a href="https://www.indexventures.com/scaling-through-chaos/full-list-of-the-210-highly-successful-companies-we-analyzed" target="_blank" rel="noopener">
-                            <strong>Scaling Through Chaos</strong>
-                            <small>Index Ventures · Essay</small>
-                        </a></li>
-                        <li><a href="https://www.nytimes.com/2018/10/21/opinion/who-will-teach-silicon-valley-to-be-ethical.html" target="_blank" rel="noopener">
-                            <strong>Who Will Teach Silicon Valley to Be Ethical?</strong>
-                            <small>Kara Swisher · NYT · Essay</small>
-                        </a></li>
-                        <li><a href="https://nntaleb.medium.com/the-world-in-which-we-live-7255aad3e18c" target="_blank" rel="noopener">
-                            <strong>The World in Which We Live Now</strong>
-                            <small>Nassim N. Taleb · Medium · Essay</small>
-                        </a></li>
-                        <li><a href="https://pluralistic.net/2023/01/21/potemkin-ai/#hey-guys" target="_blank" rel="noopener">
-                            <strong>TikTok's Enshittification</strong>
-                            <small>Cory Doctorow · Pluralistic · Essay</small>
-                        </a></li>
-                        <li><a href="https://www.profgalloway.com/how-does-the-end-begin/" target="_blank" rel="noopener">
-                            <strong>How Does the End Begin?</strong>
-                            <small>Scott Galloway · Essay</small>
-                        </a></li>
-                    </ul>
-                    <h4>Books</h4>
-                    <ul class="recommendations">
-                        <li><a href="https://www.amazon.de/Lessons-History-Will-Durant/dp/143914995X/ref=sr_1_1?crid=1X4BHQW0U4LFU&amp;dib=eyJ2IjoiMSJ9.pt4uFfQ54m-VNDE47bGt4V8rXL532uqB2VgZadL2bdfpI1OJXhwl14SgQ7uM6ABTsvOhBpyvE2l2MmI0zV-gUSO7-qrO0lDhY-mfEP-gY3HOfIxTKT9uYCWEyi3RdKndrcF6XGmhw_0jfSUa_5bFQdz7Kz3Yss7mBxarXolz4rrz_yibT5wipJObFOZGtRBnNpVCnZ2uSIRai1eZfrbFS46HekYMoaWgBYtWb15OC3E.H6U0F9Jeg5ZUbVbdBY3Daq_zIoyAWNdZ2QzC9Mfi-MA&amp;dib_tag=se&amp;keywords=the+lessons+of+history&amp;qid=1771543425&amp;sprefix=lssons+of+history%2Caps%2C107&amp;sr=8-1" target="_blank" rel="noopener">
-                            <strong>The Lessons of History</strong>
-                            <small>Will & Ariel Durant</small>
-                        </a></li>
-                        <li><a href="https://www.amazon.de/Art-Thinking-Clearly-Better-Decisions/dp/B09L5L4QW2/ref=sr_1_1?crid=2PMR67Q34ULKG&amp;dib=eyJ2IjoiMSJ9.ieD7a76zU1mTkiH1yZAe52sbQiCn2wq_dv_E2Y4Vyl0HFcI6vFX9VCsTKcQUgNpjoSpR0fRZ8N2YzcTaVkF3zSTjLojnZqJlfKWdZVE7BwpDo5h88jXLYfC2qmrNWn4vQnjE2KR4EjiFEvMRJawe9-FDdQajn21_adrYWx7iy1r1eMvl7m_SdBYopXG00XFxEAz3XUONx1ISSSC_kka1V31_wqFDkyq-CbFDuXOq36I.StnWqxhqB7KSTgYamjzzoCP9KcRNGI7NJhVDap2fouY&amp;dib_tag=se&amp;keywords=the+art+of+thinking+clearly&amp;qid=1771543387&amp;sprefix=the+art+of+thinking+clear%2Caps%2C114&amp;sr=8-1" target="_blank" rel="noopener">
-                            <strong>The Art of Thinking Clearly</strong>
-                            <small>Rolf Dobelli</small>
-                        </a></li>
-                        <li><a href="https://www.amazon.de/Meditationen-Selbstbetrachtungen-Tagebuch-Aurelius-Illustriert/dp/B0DH42LN7T/ref=sr_1_8_sspa?crid=3INACJ9WAW80N&amp;dib=eyJ2IjoiMSJ9.7rJX8hi_xmdCLzWiv7D6-fsKpaj78DLAfpbG_SB43Ts9ktBe02xjzjdVf6LlgClt_uv9cv912CuqM6yoQqGdevMsXK7tZ1qyuzo78vH2Arw7pp9k_YZIzJV9jTuQdC_5qMiiQFKcG1v82UvJ04lDtOIuN28EdZOJN7JH2y3pMSnxUaVltsb8iBxokB8UxSF-4rDmdCeXm0_K16DqRjrd89hP3D3OhHNFNFn5_arwwes.U7GBYk_cvw1f4jrjHxeURkSEXXii7BbV1jAAf826ypE&amp;dib_tag=se&amp;keywords=marcus+aurelius+meditations&amp;qid=1771543583&amp;sprefix=marcus%2Caps%2C122&amp;sr=8-8-spons&amp;aref=Wh9eOu6qQz&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&amp;psc=1" target="_blank" rel="noopener">
-                            <strong>Meditations</strong>
-                            <small>Marcus Aurelius</small>
-                        </a></li>
-                        <li><a href="https://www.amazon.de/Maths-Life-Death-Kit-Yates/dp/1787475409/" target="_blank" rel="noopener">
-                            <strong>The Maths of Life and Death</strong>
-                            <small>Kit Yates</small>
-                        </a></li>
-                        <li><a href="https://www.amazon.de/Outliers-Story-Success-Malcolm-Gladwell/dp/0141043024/" target="_blank" rel="noopener">
-                            <strong>Outliers</strong>
-                            <small>Malcolm Gladwell</small>
-                        </a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h3>Music &amp; Podcasts</h3>
-                    <small class="exploring-intro">Episodes I keep coming back to.</small>
-                    <ul class="recommendations">
-                        <li><a href="https://open.spotify.com/episode/1S8FEbhkaQQ8Yrx4e3f5Vh" target="_blank" rel="noopener">
-                            <strong>AI Expert: We Have 2 Years Before Everything Changes!</strong>
-                            <small>The Diary Of A CEO · Tristan Harris</small>
-                        </a></li>
-                        <li><a href="https://open.spotify.com/episode/11KsRpHWRB6DsqKNWlcuYC" target="_blank" rel="noopener">
-                            <strong>Humanoid Robots, Service Business & Why CEOs Won't Save Democracy</strong>
-                            <small>The Prof G Pod · Scott Galloway</small>
-                        </a></li>
-                        <li><a href="https://open.spotify.com/episode/2Xaqoz23e5QSxhmSJZ1OYL" target="_blank" rel="noopener">
-                            <strong>Doug Leone — Lessons from a Titan</strong>
-                            <small>Invest Like the Best · Patrick O'Shaughnessy</small>
-                        </a></li>
-                        <li><a href="https://open.spotify.com/episode/6SfCthv5at7QoMM5LrPxT8" target="_blank" rel="noopener">
-                            <strong>The 5 Life Lessons People Learn Too Late</strong>
-                            <small>Feel Better, Live More · Dr Gabor Maté</small>
-                        </a></li>
-                        <li><a href="https://open.spotify.com/episode/5GflinSK4UdQfl2WrQQfsG" target="_blank" rel="noopener">
-                            <strong>No Mercy / No Malice: How Does the End Begin?</strong>
-                            <small>The Prof G Pod · Scott Galloway · Read by George Hahn</small>
-                        </a></li>
-                    </ul>
-                </div>
-            </div>
+            <section class="exploring-section" aria-labelledby="books">
+                <h3 id="books">Books</h3>
+                <ul class="recommendations">
+                    <li><a href="https://www.amazon.de/Lessons-History-Will-Durant/dp/143914995X/ref=sr_1_1?crid=1X4BHQW0U4LFU&amp;dib=eyJ2IjoiMSJ9.pt4uFfQ54m-VNDE47bGt4V8rXL532uqB2VgZadL2bdfpI1OJXhwl14SgQ7uM6ABTsvOhBpyvE2l2MmI0zV-gUSO7-qrO0lDhY-mfEP-gY3HOfIxTKT9uYCWEyi3RdKndrcF6XGmhw_0jfSUa_5bFQdz7Kz3Yss7mBxarXolz4rrz_yibT5wipJObFOZGtRBnNpVCnZ2uSIRai1eZfrbFS46HekYMoaWgBYtWb15OC3E.H6U0F9Jeg5ZUbVbdBY3Daq_zIoyAWNdZ2QzC9Mfi-MA&amp;dib_tag=se&amp;keywords=the+lessons+of+history&amp;qid=1771543425&amp;sprefix=lssons+of+history%2Caps%2C107&amp;sr=8-1" target="_blank" rel="noopener">
+                        <strong>The Lessons of History</strong>
+                        <small>Will & Ariel Durant</small>
+                    </a></li>
+                    <li><a href="https://www.amazon.de/Art-Thinking-Clearly-Better-Decisions/dp/B09L5L4QW2/ref=sr_1_1?crid=2PMR67Q34ULKG&amp;dib=eyJ2IjoiMSJ9.ieD7a76zU1mTkiH1yZAe52sbQiCn2wq_dv_E2Y4Vyl0HFcI6vFX9VCsTKcQUgNpjoSpR0fRZ8N2YzcTaVkF3zSTjLojnZqJlfKWdZVE7BwpDo5h88jXLYfC2qmrNWn4vQnjE2KR4EjiFEvMRJawe9-FDdQajn21_adrYWx7iy1r1eMvl7m_SdBYopXG00XFxEAz3XUONx1ISSSC_kka1V31_wqFDkyq-CbFDuXOq36I.StnWqxhqB7KSTgYamjzzoCP9KcRNGI7NJhVDap2fouY&amp;dib_tag=se&amp;keywords=the+art+of+thinking+clearly&amp;qid=1771543387&amp;sprefix=the+art+of+thinking+clear%2Caps%2C114&amp;sr=8-1" target="_blank" rel="noopener">
+                        <strong>The Art of Thinking Clearly</strong>
+                        <small>Rolf Dobelli</small>
+                    </a></li>
+                    <li><a href="https://www.amazon.de/Meditationen-Selbstbetrachtungen-Tagebuch-Aurelius-Illustriert/dp/B0DH42LN7T/ref=sr_1_8_sspa?crid=3INACJ9WAW80N&amp;dib=eyJ2IjoiMSJ9.7rJX8hi_xmdCLzWiv7D6-fsKpaj78DLAfpbG_SB43Ts9ktBe02xjzjdVf6LlgClt_uv9cv912CuqM6yoQqGdevMsXK7tZ1qyuzo78vH2Arw7pp9k_YZIzJV9jTuQdC_5qMiiQFKcG1v82UvJ04lDtOIuN28EdZOJN7JH2y3pMSnxUaVltsb8iBxokB8UxSF-4rDmdCeXm0_K16DqRjrd89hP3D3OhHNFNFn5_arwwes.U7GBYk_cvw1f4jrjHxeURkSEXXii7BbV1jAAf826ypE&amp;dib_tag=se&amp;keywords=marcus+aurelius+meditations&amp;qid=1771543583&amp;sprefix=marcus%2Caps%2C122&amp;sr=8-8-spons&amp;aref=Wh9eOu6qQz&amp;sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&amp;psc=1" target="_blank" rel="noopener">
+                        <strong>Meditations</strong>
+                        <small>Marcus Aurelius</small>
+                    </a></li>
+                    <li><a href="https://www.amazon.de/Maths-Life-Death-Kit-Yates/dp/1787475409/" target="_blank" rel="noopener">
+                        <strong>The Maths of Life and Death</strong>
+                        <small>Kit Yates</small>
+                    </a></li>
+                    <li><a href="https://www.amazon.de/Outliers-Story-Success-Malcolm-Gladwell/dp/0141043024/" target="_blank" rel="noopener">
+                        <strong>Outliers</strong>
+                        <small>Malcolm Gladwell</small>
+                    </a></li>
+                </ul>
+            </section>
+            <section class="exploring-section" aria-labelledby="essays">
+                <h3 id="essays">Essays</h3>
+                <ul class="recommendations">
+                    <li><a href="https://paulgraham.com/taste.html" target="_blank" rel="noopener">
+                        <strong>Taste for Makers</strong>
+                        <small>Paul Graham · Essay</small>
+                    </a></li>
+                    <li><a href="https://www.highagency.com/" target="_blank" rel="noopener">
+                        <strong>High Agency in 30 Minutes</strong>
+                        <small>highagency.com · Essay</small>
+                    </a></li>
+                    <li><a href="https://www.indexventures.com/scaling-through-chaos/full-list-of-the-210-highly-successful-companies-we-analyzed" target="_blank" rel="noopener">
+                        <strong>Scaling Through Chaos</strong>
+                        <small>Index Ventures · Essay</small>
+                    </a></li>
+                    <li><a href="https://www.nytimes.com/2018/10/21/opinion/who-will-teach-silicon-valley-to-be-ethical.html" target="_blank" rel="noopener">
+                        <strong>Who Will Teach Silicon Valley to Be Ethical?</strong>
+                        <small>Kara Swisher · NYT · Essay</small>
+                    </a></li>
+                    <li><a href="https://nntaleb.medium.com/the-world-in-which-we-live-7255aad3e18c" target="_blank" rel="noopener">
+                        <strong>The World in Which We Live Now</strong>
+                        <small>Nassim N. Taleb · Medium · Essay</small>
+                    </a></li>
+                    <li><a href="https://pluralistic.net/2023/01/21/potemkin-ai/#hey-guys" target="_blank" rel="noopener">
+                        <strong>TikTok's Enshittification</strong>
+                        <small>Cory Doctorow · Pluralistic · Essay</small>
+                    </a></li>
+                    <li><a href="https://www.profgalloway.com/how-does-the-end-begin/" target="_blank" rel="noopener">
+                        <strong>How Does the End Begin?</strong>
+                        <small>Scott Galloway · Essay</small>
+                    </a></li>
+                </ul>
+            </section>
+            <section class="exploring-section" aria-labelledby="music">
+                <h3 id="music">Music</h3>
+                <p class="muted exploring-intro">Music recommendations coming soon.</p>
+            </section>
+            <section class="exploring-section" aria-labelledby="podcast">
+                <h3 id="podcast">Podcast</h3>
+                <p class="muted exploring-intro">Episodes I keep coming back to.</p>
+                <ul class="recommendations">
+                    <li><a href="https://open.spotify.com/episode/1S8FEbhkaQQ8Yrx4e3f5Vh" target="_blank" rel="noopener">
+                        <strong>AI Expert: We Have 2 Years Before Everything Changes!</strong>
+                        <small>The Diary Of A CEO · Tristan Harris</small>
+                    </a></li>
+                    <li><a href="https://open.spotify.com/episode/11KsRpHWRB6DsqKNWlcuYC" target="_blank" rel="noopener">
+                        <strong>Humanoid Robots, Service Business & Why CEOs Won't Save Democracy</strong>
+                        <small>The Prof G Pod · Scott Galloway</small>
+                    </a></li>
+                    <li><a href="https://open.spotify.com/episode/2Xaqoz23e5QSxhmSJZ1OYL" target="_blank" rel="noopener">
+                        <strong>Doug Leone — Lessons from a Titan</strong>
+                        <small>Invest Like the Best · Patrick O'Shaughnessy</small>
+                    </a></li>
+                    <li><a href="https://open.spotify.com/episode/6SfCthv5at7QoMM5LrPxT8" target="_blank" rel="noopener">
+                        <strong>The 5 Life Lessons People Learn Too Late</strong>
+                        <small>Feel Better, Live More · Dr Gabor Maté</small>
+                    </a></li>
+                    <li><a href="https://open.spotify.com/episode/5GflinSK4UdQfl2WrQQfsG" target="_blank" rel="noopener">
+                        <strong>No Mercy / No Malice: How Does the End Begin?</strong>
+                        <small>The Prof G Pod · Scott Galloway · Read by George Hahn</small>
+                    </a></li>
+                </ul>
+            </section>
         </section>
 
         <section id="contact">
